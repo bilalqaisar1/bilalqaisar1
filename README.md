@@ -1,315 +1,120 @@
 # Muhammad Bilal Qaisar
 
-**Software Engineer | AI Engineer**
+### AI Engineer | Data Science Graduate | Building Scalable AI-Powered Applications
 
-📍 Lahore, Pakistan  
-📧 muhammadbilalqaisar@gmail.com  
-🔗 LinkedIn: https://www.linkedin.com/in/muhammad-bilal-qaisar-439b13262/  
-💻 GitHub: https://github.com/bilalqaisar1  
+I build intelligent, production-oriented applications at the intersection of
+**Artificial Intelligence, Computer Vision, Generative AI, and Software Engineering**.
 
----
-
-# About Me
-
-Data Science professional specializing in **Artificial Intelligence (Agentic AI & Generative AI)**, **Machine Learning**, **Computer Vision**, and **Full-Stack Software Development**. Experienced in designing and deploying AI-powered web and mobile applications with real-time analytics, intelligent automation, and on-device AI inference.
-
-My expertise spans **LLM applications**, **Computer Vision**, **AI Agents**, **React/React Native**, **FastAPI**, **MediaPipe**, **TensorFlow Lite**, and modern cloud-native development practices.
+My work focuses on transforming AI models into practical products — from
+real-time Computer Vision and on-device inference to LLM-powered applications,
+AI agents, automation, and scalable backend systems.
 
 ---
 
-# Technical Skills
+## 🚀 What I Do
 
-## Programming Languages
-- Python
-- C++
-- SQL
-- JavaScript
-- HTML
-- CSS
-
-## Frameworks & Libraries
-- FastAPI
-- React
-- React Native
-- LangChain
-- LangGraph
-- CrewAI
-- Transformers
-- TensorFlow
-
-## Databases
-- PostgreSQL
-- MongoDB
-- Redis
-- Supabase
-
-## Vector Databases
-- Pinecone
-- FAISS
-- ChromaDB
-
-## Software Engineering
-- Object-Oriented Programming
-- Data Structures & Algorithms
-- REST APIs
-- System Design
-- Microservices
-- ETL / ELT Pipelines
-- Data Modeling & Warehousing
-- Git
-- GitHub
-- GitHub Actions (CI/CD)
-
-## Artificial Intelligence
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Agentic AI
-- Multi-Agent Systems
-- Machine Learning
-- Natural Language Processing
-- Computer Vision
-- Prompt Engineering
-- LoRA / QLoRA Fine-Tuning
-- Model Deployment
-- OCR & Document AI
-- Text-to-Speech (TTS)
-- Speech-to-Text (STT)
-- Voice AI
-
-## Tools & Platforms
-- Docker
-- Kubernetes
-- AWS EC2
-- AWS S3
-- Linux
-- OpenAI API
-- n8n
-- LiveKit
+- 🤖 Build AI-powered web and mobile applications
+- 👁️ Develop real-time Computer Vision and on-device AI solutions
+- 🧠 Build LLM, RAG, and Agentic AI applications
+- 📱 Develop cross-platform applications with React Native
+- ⚙️ Design scalable backend systems and REST APIs
+- 🔄 Automate business workflows using AI and n8n
+- ☁️ Deploy and optimize AI applications for production environments
 
 ---
 
-# Professional Experience
+## 💼 Experience
 
-## AI/CV Intern
-### 360 Solutions
-**Jun 2026 – Present**
+**AI/CV Intern — 360 Solutions**  
+*Jun 2026 – Aug 2026*
 
-### Responsibilities
+Worked on AI-powered cross-platform mobile applications, real-time Computer
+Vision pipelines, on-device inference, pose estimation, object detection,
+image classification, and TensorFlow Lite optimization.
 
-- Design and develop AI-powered cross-platform mobile applications using **React Native**.
-- Deploy real-time Computer Vision models using **MediaPipe** and **TensorFlow Lite**.
-- Build high-performance image and video processing pipelines.
-- Implement:
-  - Pose Estimation
-  - Object Detection
-  - Image Classification
-- Optimize TensorFlow Lite models using MediaPipe Tasks API.
-- Collaborate with engineering teams to deploy production-ready AI features.
+**AI Engineer Intern — Primo Dialler**  
+*Dec 2025 – Mar 2026*
 
-### Technologies
-
-- React Native
-- MediaPipe
-- TensorFlow Lite
-- Computer Vision
-- Android Development
+Developed AI-powered applications using FastAPI, React, LangChain, and
+LangGraph, with hands-on work in RAG pipelines, AI agents, workflow
+orchestration, conversational AI, TTS/STT, and production deployment.
 
 ---
 
-## AI Engineer Intern
-### Primo Dialler
+## 🧠 Technical Arsenal
 
-**Dec 2025 – Mar 2026**
+### AI & Machine Learning
+`Machine Learning` `Generative AI` `LLMs` `RAG` `Agentic AI`
+`Multi-Agent Systems` `NLP` `Computer Vision` `OCR`
+`Document AI` `Prompt Engineering` `Model Deployment`
 
-### Responsibilities
+### AI Frameworks
+`LangChain` `LangGraph` `CrewAI` `Transformers`
+`TensorFlow` `MediaPipe` `TensorFlow Lite`
 
-- Built end-to-end AI applications.
-- Developed REST APIs using FastAPI.
-- Built frontend applications using React.
-- Developed LLM applications using:
-  - LangChain
-  - LangGraph
-- Implemented:
-  - Retrieval-Augmented Generation
-  - AI Agents
-  - Workflow Automation
-- Integrated:
-  - Speech-to-Text
-  - Text-to-Speech
-- Assisted in production deployment and optimization.
+### Software Engineering
+`Python` `C++` `SQL` `JavaScript`
+`FastAPI` `React` `React Native`
+`REST APIs` `System Design` `Microservices`
 
-### Technologies
+### Data & Infrastructure
+`PostgreSQL` `MongoDB` `Redis` `Supabase`
+`Pinecone` `FAISS` `ChromaDB`
+`Docker` `Kubernetes` `AWS` `Linux`
 
-- Python
-- FastAPI
-- React
-- LangChain
-- LangGraph
-- LLMs
-- Docker
-- TTS
-- STT
+### Automation & AI Infrastructure
+`n8n` `OpenAI API` `LiveKit`
+`Git` `GitHub Actions` `CI/CD`
 
 ---
 
-# Projects
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---------|-------------|--------------|
+| **FinCortex** | AI-powered corporate reimbursement platform with intelligent receipt processing and policy validation | React · FastAPI · Supabase · LangChain · Azure Document Intelligence · LLMs |
+| **Fit Pulse AI** | On-device AI fitness application with real-time pose estimation, workout tracking, and repetition counting | React Native · MediaPipe · TensorFlow Lite · Computer Vision |
+| **IntelliHire** | AI-powered interview platform with personalized questions, voice interviews, automated evaluation, and scoring | Python · FastAPI · OpenAI · Whisper · TTS/STT |
 
 ---
 
-## FinCortex – AI Brain for Corporate Reimbursements
+## 🔬 Areas of Interest
 
-GitHub:
-https://github.com/bilalqaisar1/FinCortex-AI_Brain_for_Corporate_Reimbursements
-
-### Overview
-
-An AI-powered reimbursement management platform that automates corporate reimbursement workflows through OCR, Document AI, and intelligent policy validation.
-
-### Features
-
-- Admin, Manager and User role-based architecture
-- Receipt upload and scanning
-- OCR-based receipt understanding
-- AI validation of reimbursement policies
-- Automatic detection of non-reimbursable items
-- Reimbursement workflow automation
-- Approval tracking
-- Dashboards
-- Business insights
-
-### Technologies
-
-- React
-- FastAPI
-- Supabase
-- LangChain
-- Azure Document Intelligence
-- Docker
-- LLMs
+- Agentic AI & Multi-Agent Systems
+- Generative AI & LLM Applications
+- Retrieval-Augmented Generation
+- Computer Vision & Edge AI
+- On-Device AI
+- AI-Powered Mobile Applications
+- Intelligent Automation
+- Real-Time AI Systems
+- AI Product Engineering
+- Scalable Software Architecture
 
 ---
 
-## Fit Pulse AI – AI Fitness Trainer
+## 📊 GitHub Activity
 
-Google Play:
-https://play.google.com/store/apps/details?id=com.threesixty.fitpulse.ai
-
-### Overview
-
-An AI-powered fitness application that performs real-time pose estimation and workout tracking entirely on-device.
-
-### Features
-
-- 12 AI workout modes
-- Automatic repetition counting
-- AI Pose Correction
-- Real-time pose estimation
-- On-device inference
-- Exercise tracking
-
-### Technologies
-
-- React Native
-- MediaPipe Tasks API
-- TensorFlow Lite
-- Computer Vision
-- Text-to-Speech
+<!-- Add GitHub stats cards here -->
 
 ---
 
-## IntelliHire – Smart Hiring Powered by AI
+## 🎯 My Focus
 
-GitHub:
-https://github.com/bilalqaisar1/IntelliHire-Smart-hiring-powered-by-AI
+> Building scalable AI systems that turn complex problems into simple,
+> intelligent, and production-ready solutions.
 
-### Overview
-
-An AI-powered interview assistant capable of conducting automated interviews through speech and LLMs.
-
-### Features
-
-- Resume parsing
-- AI-generated interview questions
-- Voice interviews
-- Speech-to-Text
-- Text-to-Speech
-- Automatic candidate evaluation
-- AI scoring
-
-### Technologies
-
-- Python
-- FastAPI
-- Streamlit
-- OpenAI
-- Faster Whisper
-- TTS
-- STT
+I am particularly interested in building AI products that combine
+**intelligence, automation, real-time processing, and great user experiences.**
 
 ---
 
-# Education
+## 🤝 Let's Connect
 
-## Punjab University College of Information Technology (PUCIT)
-
-**Bachelor of Data Science**
-
-December 2022 – May 2026
-
-Lahore, Pakistan
+- 💼 LinkedIn: [Muhammad Bilal Qaisar](https://www.linkedin.com/in/muhammad-bilal-qaisar-439b13262/)
+- 📧 Email: muhammadbilalqaiar@gmail.com
+- 📍 Lahore, Pakistan
 
 ---
 
-# Core Competencies
-
-- Artificial Intelligence
-- Agentic AI
-- Generative AI
-- Machine Learning
-- Computer Vision
-- Large Language Models
-- AI Agents
-- RAG Systems
-- OCR
-- Document AI
-- Mobile AI
-- On-device AI
-- React Native
-- FastAPI
-- Backend Development
-- Full-Stack Development
-- REST APIs
-- Docker
-- Cloud Deployment
-- Production AI Systems
-
----
-
-# Areas of Interest
-
-- AI Agents
-- Multi-Agent Systems
-- Computer Vision
-- Mobile AI
-- Edge AI
-- Large Language Models
-- Agentic Workflows
-- AI Automation
-- Real-Time Analytics
-- Intelligent Mobile Applications
-
----
-
-# Contact
-
-**Muhammad Bilal Qaisar**
-
-📧 muhammadbilalqaisar@gmail.com
-
-📍 Lahore, Pakistan
-
-GitHub:
-https://github.com/bilalqaisar1
-
-LinkedIn:
-https://www.linkedin.com/in/muhammad-bilal-qaisar-439b13262/
+⭐ If you find my projects useful, consider giving them a star!
